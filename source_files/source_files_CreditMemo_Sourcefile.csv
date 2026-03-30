@@ -1,0 +1,101 @@
+TransactionID,InvoiceNumber,Client,TransactionDate,ItemDescription,ItemAmount,AppliedAmount
+CM001,INV001,Acme Corp,01/01/2025,Product A Return,500.0,450.0
+CM002,INV002,Beta Inc,01/02/2025,Service Refund,300.0,270.0
+CM003,INV003,Gamma Ltd,01/03/2025,Product B Return,750.0,700.0
+CM004,INV004,Delta Co,01/04/2025,Damaged Goods,200.0,180.0
+CM005,INV005,Alpha Enterprises,01/05/2025,Overcharge Adjustment,400.0,360.0
+CM006,INV006,Omega Solutions,01/06/2025,Product C Return,600.0,550.0
+CM007,INV007,Zeta Corp,01/07/2025,Service Cancellation,250.0,225.0
+CM008,INV008,Epsilon LLC,01/08/2025,Product D Return,800.0,720.0
+CM009,INV009,Theta Group,01/09/2025,Incorrect Billing,350.0,315.0
+CM010,INV010,Iota Industries,01/10/2025,Product E Return,450.0,400.0
+CM011,INV011,Acme Corp,01/11/2025,Product A Return,550.0,500.0
+CM012,INV012,Beta Inc,01/12/2025,Service Refund,320.0,290.0
+CM013,INV013,Gamma Ltd,01/13/2025,Product B Return,780.0,730.0
+CM014,INV014,Delta Co,01/14/2025,Damaged Goods,210.0,190.0
+CM015,INV015,Alpha Enterprises,01/15/2025,Overcharge Adjustment,420.0,380.0
+CM016,INV016,Omega Solutions,01/16/2025,Product C Return,620.0,570.0
+CM017,INV017,Zeta Corp,01/17/2025,Service Cancellation,260.0,235.0
+CM018,INV018,Epsilon LLC,01/18/2025,Product D Return,820.0,740.0
+CM019,INV019,Theta Group,01/19/2025,Incorrect Billing,360.0,325.0
+CM020,INV020,Iota Industries,01/20/2025,Product E Return,460.0,410.0
+CM021,INV021,Acme Corp,01/21/2025,Product A Return,510.0,460.0
+CM022,INV022,Beta Inc,01/22/2025,Service Refund,310.0,280.0
+CM023,INV023,Gamma Ltd,01/23/2025,Product B Return,760.0,710.0
+CM024,INV024,Delta Co,01/24/2025,Damaged Goods,220.0,200.0
+CM025,INV025,Alpha Enterprises,01/25/2025,Overcharge Adjustment,430.0,390.0
+CM026,INV026,Omega Solutions,01/26/2025,Product C Return,630.0,580.0
+CM027,INV027,Zeta Corp,01/27/2025,Service Cancellation,270.0,245.0
+CM028,INV028,Epsilon LLC,01/28/2025,Product D Return,830.0,750.0
+CM029,INV029,Theta Group,01/29/2025,Incorrect Billing,370.0,335.0
+CM030,INV030,Iota Industries,01/30/2025,Product E Return,470.0,420.0
+CM031,INV031,Acme Corp,01/31/2025,Product A Return,520.0,470.0
+CM032,INV032,Beta Inc,02/01/2025,Service Refund,330.0,300.0
+CM033,INV033,Gamma Ltd,02/02/2025,Product B Return,770.0,720.0
+CM034,INV034,Delta Co,02/03/2025,Damaged Goods,230.0,210.0
+CM035,INV035,Alpha Enterprises,02/04/2025,Overcharge Adjustment,440.0,400.0
+CM036,INV036,Omega Solutions,02/05/2025,Product C Return,640.0,590.0
+CM037,INV037,Zeta Corp,02/06/2025,Service Cancellation,280.0,255.0
+CM038,INV038,Epsilon LLC,02/07/2025,Product D Return,840.0,760.0
+CM039,INV039,Theta Group,02/08/2025,Incorrect Billing,380.0,345.0
+CM040,INV040,Iota Industries,02/09/2025,Product E Return,480.0,430.0
+CM041,INV041,Acme Corp,02/10/2025,Product A Return,530.0,480.0
+CM042,INV042,Beta Inc,02/11/2025,Service Refund,340.0,310.0
+CM043,INV043,Gamma Ltd,02/12/2025,Product B Return,780.0,730.0
+CM044,INV044,Delta Co,02/13/2025,Damaged Goods,240.0,220.0
+CM045,INV045,Alpha Enterprises,02/14/2025,Overcharge Adjustment,450.0,410.0
+CM046,INV046,Omega Solutions,02/15/2025,Product C Return,650.0,600.0
+CM047,INV047,Zeta Corp,02/16/2025,Service Cancellation,290.0,265.0
+CM048,INV048,Epsilon LLC,02/17/2025,Product D Return,850.0,770.0
+CM049,INV049,Theta Group,02/18/2025,Incorrect Billing,390.0,355.0
+CM050,INV050,Iota Industries,02/19/2025,Product E Return,490.0,440.0
+CM051,INV051,Acme Corp,02/20/2025,Product A Return,540.0,490.0
+CM052,INV052,Beta Inc,02/21/2025,Service Refund,350.0,320.0
+CM053,INV053,Gamma Ltd,02/22/2025,Product B Return,790.0,740.0
+CM054,INV054,Delta Co,02/23/2025,Damaged Goods,250.0,230.0
+CM055,INV055,Alpha Enterprises,02/24/2025,Overcharge Adjustment,460.0,420.0
+CM056,INV056,Omega Solutions,02/25/2025,Product C Return,660.0,610.0
+CM057,INV057,Zeta Corp,02/26/2025,Service Cancellation,300.0,275.0
+CM058,INV058,Epsilon LLC,02/27/2025,Product D Return,860.0,780.0
+CM059,INV059,Theta Group,02/28/2025,Incorrect Billing,400.0,360.0
+CM060,INV060,Iota Industries,03/01/2025,Product E Return,500.0,450.0
+CM061,INV061,Acme Corp,03/02/2025,Product A Return,550.0,500.0
+CM062,INV062,Beta Inc,03/03/2025,Service Refund,360.0,330.0
+CM063,INV063,Gamma Ltd,03/04/2025,Product B Return,800.0,750.0
+CM064,INV064,Delta Co,03/05/2025,Damaged Goods,260.0,240.0
+CM065,INV065,Alpha Enterprises,03/06/2025,Overcharge Adjustment,470.0,430.0
+CM066,INV066,Omega Solutions,03/07/2025,Product C Return,670.0,620.0
+CM067,INV067,Zeta Corp,03/08/2025,Service Cancellation,310.0,285.0
+CM068,INV068,Epsilon LLC,03/09/2025,Product D Return,870.0,790.0
+CM069,INV069,Theta Group,03/10/2025,Incorrect Billing,410.0,370.0
+CM070,INV070,Iota Industries,03/11/2025,Product E Return,510.0,460.0
+CM071,INV071,Acme Corp,03/12/2025,Product A Return,560.0,510.0
+CM072,INV072,Beta Inc,03/13/2025,Service Refund,370.0,340.0
+CM073,INV073,Gamma Ltd,03/14/2025,Product B Return,810.0,760.0
+CM074,INV074,Delta Co,03/15/2025,Damaged Goods,270.0,250.0
+CM075,INV075,Alpha Enterprises,03/16/2025,Overcharge Adjustment,480.0,440.0
+CM076,INV076,Omega Solutions,03/17/2025,Product C Return,680.0,630.0
+CM077,INV077,Zeta Corp,03/18/2025,Service Cancellation,320.0,295.0
+CM078,INV078,Epsilon LLC,03/19/2025,Product D Return,880.0,800.0
+CM079,INV079,Theta Group,03/20/2025,Incorrect Billing,420.0,380.0
+CM080,INV080,Iota Industries,03/21/2025,Product E Return,520.0,470.0
+CM081,INV081,Acme Corp,03/22/2025,Product A Return,570.0,520.0
+CM082,INV082,Beta Inc,03/23/2025,Service Refund,380.0,350.0
+CM083,INV083,Gamma Ltd,03/24/2025,Product B Return,820.0,770.0
+CM084,INV084,Delta Co,03/25/2025,Damaged Goods,280.0,260.0
+CM085,INV085,Alpha Enterprises,03/26/2025,Overcharge Adjustment,490.0,450.0
+CM086,INV086,Omega Solutions,03/27/2025,Product C Return,690.0,640.0
+CM087,INV087,Zeta Corp,03/28/2025,Service Cancellation,330.0,305.0
+CM088,INV088,Epsilon LLC,03/29/2025,Product D Return,890.0,810.0
+CM089,INV089,Theta Group,03/30/2025,Incorrect Billing,430.0,390.0
+CM090,INV090,Iota Industries,03/31/2025,Product E Return,530.0,480.0
+CM091,INV091,Acme Corp,04/01/2025,Product A Return,580.0,530.0
+CM092,INV092,Beta Inc,04/02/2025,Service Refund,390.0,360.0
+CM093,INV093,Gamma Ltd,04/03/2025,Product B Return,830.0,780.0
+CM094,INV094,Delta Co,04/04/2025,Damaged Goods,290.0,270.0
+CM095,INV095,Alpha Enterprises,04/05/2025,Overcharge Adjustment,500.0,460.0
+CM096,INV096,Omega Solutions,04/06/2025,Product C Return,700.0,650.0
+CM097,INV097,Zeta Corp,04/07/2025,Service Cancellation,340.0,315.0
+CM098,INV098,Epsilon LLC,04/08/2025,Product D Return,900.0,820.0
+CM099,INV099,Theta Group,04/09/2025,Incorrect Billing,440.0,400.0
+CM100,INV100,Iota Industries,04/10/2025,Product E Return,540.0,490.0

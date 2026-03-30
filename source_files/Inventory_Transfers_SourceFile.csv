@@ -1,0 +1,101 @@
+External Reference,Transaction Date,Origin Location,Destination Location,Posting Month,Remarks,Affiliate,Classification,Division,Adjustment Cause,Product Code,Item Notes,Measurement Unit,Stock On Hand,Qty To Move
+EXT-001,08/29/2025,Warehouse A,Store B,Aug-25,Transfer for restock,Main Sub,Class1,Dept1,Stock Adjustment,ITEM-1001,Widget transfer,Each,100,50
+EXT-002,08/30/2025,Store B,Warehouse A,Aug-25,Excess return,West Sub,Class2,Dept2,Damage Return,ITEM-1002,Gadget move,Pack,200,100
+EXT-003,08/31/2025,Warehouse A,Store C,Aug-25,Seasonal shift,Main Sub,Class3,Dept3,Seasonal,ITEM-1003,Tool relocation,Box,150,75
+EXT-004,09-01-2025,Store C,Warehouse A,Sep-25,Overstock,East Sub,Class1,Dept1,Overstock,ITEM-1004,Part transfer,Each,300,150
+EXT-005,09-02-2025,Warehouse A,Store B,Sep-25,Restock request,Main Sub,Class2,Dept2,Restock,ITEM-1005,Accessory move,Pack,250,125
+EXT-006,09-03-2025,Store B,Warehouse A,Sep-25,Return faulty,West Sub,Class3,Dept3,Faulty Return,ITEM-1001,Widget transfer,Each,120,60
+EXT-007,09-04-2025,Warehouse A,Store C,Sep-25,Promo prep,Main Sub,Class1,Dept1,Promotion,ITEM-1002,Gadget move,Pack,180,90
+EXT-008,09-05-2025,Store C,Warehouse A,Sep-25,Excess inventory,East Sub,Class2,Dept2,Excess,ITEM-1003,Tool relocation,Box,220,110
+EXT-009,09-06-2025,Warehouse A,Store B,Sep-25,Branch transfer,Main Sub,Class3,Dept3,Branch Move,ITEM-1004,Part transfer,Each,140,70
+EXT-010,09-07-2025,Store B,Warehouse A,Sep-25,Quality check,West Sub,Class1,Dept1,Quality,ITEM-1005,Accessory move,Pack,260,130
+EXT-011,09-08-2025,Warehouse A,Store C,Sep-25,Restock urgent,Main Sub,Class2,Dept2,Urgent Restock,ITEM-1001,Widget transfer,Each,160,80
+EXT-012,09-09-2025,Store C,Warehouse A,Sep-25,Return unsold,East Sub,Class3,Dept3,Unsold Return,ITEM-1002,Gadget move,Pack,280,140
+EXT-013,09-10-2025,Warehouse A,Store B,Sep-25,Season end,Main Sub,Class1,Dept1,Season End,ITEM-1003,Tool relocation,Box,170,85
+EXT-014,09-11-2025,Store B,Warehouse A,Sep-25,Overorder correction,West Sub,Class2,Dept2,Correction,ITEM-1004,Part transfer,Each,290,145
+EXT-015,09-12-2025,Warehouse A,Store C,Sep-25,New stock alloc,Main Sub,Class3,Dept3,New Alloc,ITEM-1005,Accessory move,Pack,190,95
+EXT-016,09/13/2025,Store C,Warehouse A,Sep-25,Faulty batch, East Sub,Class1,Dept1,Faulty Batch,ITEM-1001,Widget transfer,Each,310,155
+EXT-017,09/14/2025,Warehouse A,Store B,Sep-25,Promo support,Main Sub,Class2,Dept2,Promo Support,ITEM-1002,Gadget move,Pack,210,105
+EXT-018,09/15/2025,Store B,Warehouse A,Sep-25,Excess sale,West Sub,Class3,Dept3,Excess Sale,ITEM-1003,Tool relocation,Box,320,160
+EXT-019,09/16/2025,Warehouse A,Store C,Sep-25,Branch req,Main Sub,Class1,Dept1,Branch Req,ITEM-1004,Part transfer,Each,230,115
+EXT-020,09/17/2025,Store C,Warehouse A,Sep-25,QC fail,East Sub,Class2,Dept2,QC Fail,ITEM-1005,Accessory move,Pack,330,165
+EXT-021,09/18/2025,Warehouse A,Store B,Sep-25,Restock plan,Main Sub,Class3,Dept3,Restock Plan,ITEM-1001,Widget transfer,Each,240,120
+EXT-022,09/19/2025,Store B,Warehouse A,Sep-25,Return promo,West Sub,Class1,Dept1,Promo Return,ITEM-1002,Gadget move,Pack,340,170
+EXT-023,09/20/2025,Warehouse A,Store C,Sep-25,Overstock move,Main Sub,Class2,Dept2,Overstock Move,ITEM-1003,Tool relocation,Box,250,125
+EXT-024,09/21/2025,Store C,Warehouse A,Sep-25,Damage report,East Sub,Class3,Dept3,Damage,ITEM-1004,Part transfer,Each,350,175
+EXT-025,09/22/2025,Warehouse A,Store B,Sep-25,Season prep,Main Sub,Class1,Dept1,Season Prep,ITEM-1005,Accessory move,Pack,260,130
+EXT-026,09/23/2025,Store B,Warehouse A,Sep-25,Excess return,West Sub,Class2,Dept2,Excess Return,ITEM-1001,Widget transfer,Each,360,180
+EXT-027,09/24/2025,Warehouse A,Store C,Sep-25,Urgent transfer,Main Sub,Class3,Dept3,Urgent,ITEM-1002,Gadget move,Pack,270,135
+EXT-028,09/25/2025,Store C,Warehouse A,Sep-25,Quality issue,East Sub,Class1,Dept1,Quality Issue,ITEM-1003,Tool relocation,Box,370,185
+EXT-029,09/26/2025,Warehouse A,Store B,Sep-25,Branch alloc,Main Sub,Class2,Dept2,Branch Alloc,ITEM-1004,Part transfer,Each,280,140
+EXT-030,09/27/2025,Store B,Warehouse A,Sep-25,Return batch,West Sub,Class3,Dept3,Batch Return,ITEM-1005,Accessory move,Pack,380,190
+EXT-031,09/28/2025,Warehouse A,Store C,Sep-25,Promo alloc,Main Sub,Class1,Dept1,Promo Alloc,ITEM-1001,Widget transfer,Each,290,145
+EXT-032,09/29/2025,Store C,Warehouse A,Sep-25,Excess inventory,East Sub,Class2,Dept2,Excess Inv,ITEM-1002,Gadget move,Pack,390,195
+EXT-033,09/30/2025,Warehouse A,Store B,Sep-25,Restock seasonal,Main Sub,Class3,Dept3,Seasonal Restock,ITEM-1003,Tool relocation,Box,300,150
+EXT-034,10-01-2025,Store B,Warehouse A,Oct-25,Overorder,West Sub,Class1,Dept1,Overorder,ITEM-1004,Part transfer,Each,400,200
+EXT-035,10-02-2025,Warehouse A,Store C,Oct-25,New arrival alloc,Main Sub,Class2,Dept2,New Arrival,ITEM-1005,Accessory move,Pack,310,155
+EXT-036,10-03-2025,Store C,Warehouse A,Oct-25,Faulty return,East Sub,Class3,Dept3,Faulty,ITEM-1001,Widget transfer,Each,410,205
+EXT-037,10-04-2025,Warehouse A,Store B,Oct-25,Support promo,Main Sub,Class1,Dept1,Support Promo,ITEM-1002,Gadget move,Pack,320,160
+EXT-038,10-05-2025,Store B,Warehouse A,Oct-25,Sale excess,West Sub,Class2,Dept2,Sale Excess,ITEM-1003,Tool relocation,Box,420,210
+EXT-039,10-06-2025,Warehouse A,Store C,Oct-25,Req branch,Main Sub,Class3,Dept3,Req Branch,ITEM-1004,Part transfer,Each,330,165
+EXT-040,10-07-2025,Store C,Warehouse A,Oct-25,Fail QC,East Sub,Class1,Dept1,Fail QC,ITEM-1005,Accessory move,Pack,430,215
+EXT-041,10-08-2025,Warehouse A,Store B,Oct-25,Plan restock,Main Sub,Class2,Dept2,Plan Restock,ITEM-1001,Widget transfer,Each,340,170
+EXT-042,10-09-2025,Store B,Warehouse A,Oct-25,Promo return,West Sub,Class3,Dept3,Promo Return,ITEM-1002,Gadget move,Pack,440,220
+EXT-043,10-10-2025,Warehouse A,Store C,Oct-25,Move overstock,Main Sub,Class1,Dept1,Move Overstock,ITEM-1003,Tool relocation,Box,350,175
+EXT-044,10-11-2025,Store C,Warehouse A,Oct-25,Report damage,East Sub,Class2,Dept2,Report Damage,ITEM-1004,Part transfer,Each,450,225
+EXT-045,10-12-2025,Warehouse A,Store B,Oct-25,Prep season,Main Sub,Class3,Dept3,Prep Season,ITEM-1005,Accessory move,Pack,360,180
+EXT-046,10/13/2025,Store B,Warehouse A,Oct-25,Return excess,West Sub,Class1,Dept1,Return Excess,ITEM-1001,Widget transfer,Each,460,230
+EXT-047,10/14/2025,Warehouse A,Store C,Oct-25,Transfer urgent,Main Sub,Class2,Dept2,Transfer Urgent,ITEM-1002,Gadget move,Pack,370,185
+EXT-048,10/15/2025,Store C,Warehouse A,Oct-25,Issue quality,East Sub,Class3,Dept3,Issue Quality,ITEM-1003,Tool relocation,Box,470,235
+EXT-049,10/16/2025,Warehouse A,Store B,Oct-25,Alloc branch,Main Sub,Class1,Dept1,Alloc Branch,ITEM-1004,Part transfer,Each,380,190
+EXT-050,10/17/2025,Store B,Warehouse A,Oct-25,Batch return,West Sub,Class2,Dept2,Batch Return,ITEM-1005,Accessory move,Pack,480,240
+EXT-051,10/18/2025,Warehouse A,Store C,Oct-25,Alloc promo,Main Sub,Class3,Dept3,Alloc Promo,ITEM-1001,Widget transfer,Each,390,195
+EXT-052,10/19/2025,Store C,Warehouse A,Oct-25,Inv excess,East Sub,Class1,Dept1,Inv Excess,ITEM-1002,Gadget move,Pack,490,245
+EXT-053,10/20/2025,Warehouse A,Store B,Oct-25,Restock seasonal,Main Sub,Class2,Dept2,Restock Seasonal,ITEM-1003,Tool relocation,Box,400,200
+EXT-054,10/21/2025,Store B,Warehouse A,Oct-25,Overorder,West Sub,Class3,Dept3,Overorder,ITEM-1004,Part transfer,Each,500,250
+EXT-055,10/22/2025,Warehouse A,Store C,Oct-25,Alloc new,Main Sub,Class1,Dept1,Alloc New,ITEM-1005,Accessory move,Pack,410,205
+EXT-056,10/23/2025,Store C,Warehouse A,Oct-25,Return faulty,East Sub,Class2,Dept2,Return Faulty,ITEM-1001,Widget transfer,Each,510,255
+EXT-057,10/24/2025,Warehouse A,Store B,Oct-25,Support promo,Main Sub,Class3,Dept3,Support Promo,ITEM-1002,Gadget move,Pack,420,210
+EXT-058,10/25/2025,Store B,Warehouse A,Oct-25,Excess sale,West Sub,Class1,Dept1,Excess Sale,ITEM-1003,Tool relocation,Box,520,260
+EXT-059,10/26/2025,Warehouse A,Store C,Oct-25,Branch req,Main Sub,Class2,Dept2,Branch Req,ITEM-1004,Part transfer,Each,430,215
+EXT-060,10/27/2025,Store C,Warehouse A,Oct-25,QC fail,East Sub,Class3,Dept3,QC Fail,ITEM-1005,Accessory move,Pack,530,265
+EXT-061,10/28/2025,Warehouse A,Store B,Oct-25,Restock plan,Main Sub,Class1,Dept1,Restock Plan,ITEM-1001,Widget transfer,Each,440,220
+EXT-062,10/29/2025,Store B,Warehouse A,Oct-25,Return promo,West Sub,Class2,Dept2,Return Promo,ITEM-1002,Gadget move,Pack,540,270
+EXT-063,10/30/2025,Warehouse A,Store C,Oct-25,Overstock move,Main Sub,Class3,Dept3,Overstock Move,ITEM-1003,Tool relocation,Box,450,225
+EXT-064,10/31/2025,Store C,Warehouse A,Oct-25,Damage report,East Sub,Class1,Dept1,Damage Report,ITEM-1004,Part transfer,Each,550,275
+EXT-065,11-01-2025,Warehouse A,Store B,Nov-25,Season prep,Main Sub,Class2,Dept2,Season Prep,ITEM-1005,Accessory move,Pack,460,230
+EXT-066,11-02-2025,Store B,Warehouse A,Nov-25,Excess return,West Sub,Class3,Dept3,Excess Return,ITEM-1001,Widget transfer,Each,560,280
+EXT-067,11-03-2025,Warehouse A,Store C,Nov-25,Urgent transfer,Main Sub,Class1,Dept1,Urgent Transfer,ITEM-1002,Gadget move,Pack,470,235
+EXT-068,11-04-2025,Store C,Warehouse A,Nov-25,Quality issue,East Sub,Class2,Dept2,Quality Issue,ITEM-1003,Tool relocation,Box,570,285
+EXT-069,11-05-2025,Warehouse A,Store B,Nov-25,Branch alloc,Main Sub,Class3,Dept3,Branch Alloc,ITEM-1004,Part transfer,Each,480,240
+EXT-070,11-06-2025,Store B,Warehouse A,Nov-25,Batch return,West Sub,Class1,Dept1,Batch Return,ITEM-1005,Accessory move,Pack,580,290
+EXT-071,11-07-2025,Warehouse A,Store C,Nov-25,Promo alloc,Main Sub,Class2,Dept2,Promo Alloc,ITEM-1001,Widget transfer,Each,490,245
+EXT-072,11-08-2025,Store C,Warehouse A,Nov-25,Excess inv,East Sub,Class3,Dept3,Excess Inv,ITEM-1002,Gadget move,Pack,590,295
+EXT-073,11-09-2025,Warehouse A,Store B,Nov-25,Seasonal restock,Main Sub,Class1,Dept1,Seasonal Restock,ITEM-1003,Tool relocation,Box,500,250
+EXT-074,11-10-2025,Store B,Warehouse A,Nov-25,Overorder,West Sub,Class2,Dept2,Overorder,ITEM-1004,Part transfer,Each,600,300
+EXT-075,11-11-2025,Warehouse A,Store C,Nov-25,New alloc,Main Sub,Class3,Dept3,New Alloc,ITEM-1005,Accessory move,Pack,510,255
+EXT-076,11-12-2025,Store C,Warehouse A,Nov-25,Faulty return,East Sub,Class1,Dept1,Faulty Return,ITEM-1001,Widget transfer,Each,610,305
+EXT-077,11/13/2025,Warehouse A,Store B,Nov-25,Promo support,Main Sub,Class2,Dept2,Promo Support,ITEM-1002,Gadget move,Pack,520,260
+EXT-078,11/14/2025,Store B,Warehouse A,Nov-25,Sale excess,West Sub,Class3,Dept3,Sale Excess,ITEM-1003,Tool relocation,Box,620,310
+EXT-079,11/15/2025,Warehouse A,Store C,Nov-25,Req branch,Main Sub,Class1,Dept1,Req Branch,ITEM-1004,Part transfer,Each,530,265
+EXT-080,11/16/2025,Store C,Warehouse A,Nov-25,QC fail,East Sub,Class2,Dept2,QC Fail,ITEM-1005,Accessory move,Pack,630,315
+EXT-081,11/17/2025,Warehouse A,Store B,Nov-25,Restock plan,Main Sub,Class3,Dept3,Restock Plan,ITEM-1001,Widget transfer,Each,540,270
+EXT-082,11/18/2025,Store B,Warehouse A,Nov-25,Promo return,West Sub,Class1,Dept1,Promo Return,ITEM-1002,Gadget move,Pack,640,320
+EXT-083,11/19/2025,Warehouse A,Store C,Nov-25,Overstock move,Main Sub,Class2,Dept2,Overstock Move,ITEM-1003,Tool relocation,Box,550,275
+EXT-084,11/20/2025,Store C,Warehouse A,Nov-25,Damage report,East Sub,Class3,Dept3,Damage Report,ITEM-1004,Part transfer,Each,650,325
+EXT-085,11/21/2025,Warehouse A,Store B,Nov-25,Season prep,Main Sub,Class1,Dept1,Season Prep,ITEM-1005,Accessory move,Pack,560,280
+EXT-086,11/22/2025,Store B,Warehouse A,Nov-25,Excess return,West Sub,Class2,Dept2,Excess Return,ITEM-1001,Widget transfer,Each,660,330
+EXT-087,11/23/2025,Warehouse A,Store C,Nov-25,Urgent transfer,Main Sub,Class3,Dept3,Urgent Transfer,ITEM-1002,Gadget move,Pack,570,285
+EXT-088,11/24/2025,Store C,Warehouse A,Nov-25,Quality issue,East Sub,Class1,Dept1,Quality Issue,ITEM-1003,Tool relocation,Box,670,335
+EXT-089,11/25/2025,Warehouse A,Store B,Nov-25,Branch alloc,Main Sub,Class2,Dept2,Branch Alloc,ITEM-1004,Part transfer,Each,580,290
+EXT-090,11/26/2025,Store B,Warehouse A,Nov-25,Batch return,West Sub,Class3,Dept3,Batch Return,ITEM-1005,Accessory move,Pack,680,340
+EXT-091,11/27/2025,Warehouse A,Store C,Nov-25,Promo alloc,Main Sub,Class1,Dept1,Promo Alloc,ITEM-1001,Widget transfer,Each,590,295
+EXT-092,11/28/2025,Store C,Warehouse A,Nov-25,Excess inv,East Sub,Class2,Dept2,Excess Inv,ITEM-1002,Gadget move,Pack,690,345
+EXT-093,11/29/2025,Warehouse A,Store B,Nov-25,Seasonal restock,Main Sub,Class3,Dept3,Seasonal Restock,ITEM-1003,Tool relocation,Box,600,300
+EXT-094,11/30/2025,Store B,Warehouse A,Nov-25,Overorder,West Sub,Class1,Dept1,Overorder,ITEM-1004,Part transfer,Each,700,350
+EXT-095,12-01-2025,Warehouse A,Store C,Dec-25,New alloc,Main Sub,Class2,Dept2,New Alloc,ITEM-1005,Accessory move,Pack,610,305
+EXT-096,12-02-2025,Store C,Warehouse A,Dec-25,Faulty return,East Sub,Class3,Dept3,Faulty Return,ITEM-1001,Widget transfer,Each,710,355
+EXT-097,12-03-2025,Warehouse A,Store B,Dec-25,Promo support,Main Sub,Class1,Dept1,Promo Support,ITEM-1002,Gadget move,Pack,620,310
+EXT-098,12-04-2025,Store B,Warehouse A,Dec-25,Sale excess,West Sub,Class2,Dept2,Sale Excess,ITEM-1003,Tool relocation,Box,720,360
+EXT-099,12-05-2025,Warehouse A,Store C,Dec-25,Branch req,Main Sub,Class3,Dept3,Branch Req,ITEM-1004,Part transfer,Each,630,315
+EXT-100,12-06-2025,Store C,Warehouse A,Dec-25,QC fail,East Sub,Class1,Dept1,QC Fail,ITEM-1005,Accessory move,Pack,730,365

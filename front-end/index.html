@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>File Upload and Transform</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <style>
+    #container {
+      max-width: 480px;
+      margin: 40px auto;
+      font-family: Arial, sans-serif;
+      padding: 24px;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+    }
+    h1 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 24px;
+    }
+    label {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    input[type="file"], select, button {
+      width: 100%;
+      margin-bottom: 18px;
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      background: #007acc;
+      color: #fff;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background .15s;
+    }
+    button:hover {
+      background: #005fa3;
+    }
+    #output {
+      margin-top: 26px;
+      background: #f6f8fa;
+      padding: 14px;
+      border-radius: 6px;
+      color: #444;
+      font-size: 1rem;
+      word-break: break-all;
+      white-space: pre-wrap;
+      border: 1px solid #e1e4e8;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <h1>Data File Mapping</h1>
+
+    <form id="uploadForm">
+      <label for="fileInput">Upload Source File</label>
+      <input type="file" id="fileInput" name="file" required />
+
+      <label for="validationDropdown">Choose Validation File (optional)</label>
+      <select id="validationDropdown" name="validation_file">
+        <option value="" selected>Auto-detect (recommended)</option>
+      </select>
+
+      <button type="submit">Upload and Proceed</button>
+    </form>
+
+    <div id="output"></div>
+  </div>
+
+  <script>
+    const form = document.getElementById("uploadForm");
+    const fileInput = document.getElementById("fileInput");
+    const dropdown = document.getElementById("validationDropdown");
+    const output = document.getElementById("output");
+
+    // Load validation files list
+    fetch('/static/validation_files.json')
+      .then(response => response.json())
+      .then(filesMap => {
+        dropdown.innerHTML = '<option value="" selected>Auto-detect (recommended)</option>';
+        for (const [label, url] of Object.entries(filesMap)) {
+          const option = document.createElement('option');
+          option.value = url;
+          option.textContent = label;
+          dropdown.appendChild(option);
+        }
+      })
+      .catch(() => {
+        dropdown.innerHTML = '<option value="">Auto-detect (recommended)</option><option disabled>Error loading files</option>';
+      });
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (fileInput.files.length === 0) {
+        output.textContent = "Please select a source file to upload.";
+        return;
+      }
+
+      output.textContent = "Uploading and converting...";
+
+      const formData = new FormData();
+      formData.append("file", fileInput.files[0]);
+      formData.append("fbdi_validations_file_path", dropdown.value || "");
+      const selectedText = dropdown.selectedIndex > 0 ? dropdown.options[dropdown.selectedIndex].text : "";
+      formData.append("file_details", selectedText);
+
+      try {
+        const response = await fetch("/process/", {
+          method: "POST",
+          body: formData,
+        });
+
+        if (!response.ok) {
+          const err = await response.json();
+          throw new Error(err.detail || err.message || "Conversion failed");
+        }
+
+        const data = await response.json();
+        // Only display the three requested results
+        output.textContent =
+          "1. Source file path:\n" + data.gcs_url + "\n\n" +
+          "2. Validations file path:\n" + data.fbdi_validations_file_path + "\n\n" +
+          "3. File details:\n" + data.file_details;
+        fileInput.value = "";
+      } catch (err) {
+        output.textContent = `Error: ${err.message}`;
+      }
+    });
+  </script>
+</body>
+</html>

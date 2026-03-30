@@ -1,0 +1,24 @@
+{
+  "Financials_Employees_Employee-Expenses-Import": "gs://gcs_artifacts/validation_files/ExpenseReport_validations.csv",
+  "Financials_Vendors_Vendors-Import": "gs://gcs_artifacts/validation_files/Vendor_Template_validations.csv",
+  "Financials_Vendors_Vendor-Bills-Import": "gs://gcs_artifacts/validation_files/Vendor_Bills_validations.csv",
+  "Financials_Inventory_Non-Inventory-Items-Import": "gs://gcs_artifacts/validation_files/Non_Inventory_Item_validations.csv",
+  "Financials_Invoices_Open-Invoices-Import": "gs://gcs_artifacts/validation_files/Open_Invoices_validations.csv",
+  "Financials_Orders_Purchase-Orders-Import": "gs://gcs_artifacts/validation_files/purchase_orders_validations.csv",
+  "Financials_Orders_Sales-Orders-Import": "gs://gcs_artifacts/validation_files/Sales_Order_validations.csv",
+  "Financials_Sales_Service-Sale-Items-Import": "gs://gcs_artifacts/validation_files/Service_Sale_Item_validations.csv",
+  "Financials_Locations_Locations-Import": "gs://gcs_artifacts/validation_files/Locations_validations.csv",
+  "Financials_Inventory_Inventory-Transfer-Import": "gs://gcs_artifacts/validation_files/Inventory_Transfers_validations.csv",
+  "Financials_Customers_Customers-Import": "gs://gcs_artifacts/validation_files/Customers_validations.csv",
+  "Financials_Departments_Departments-Import": "gs://gcs_artifacts/validation_files/department_validations.csv",
+  "Financials_Currency_Currency-Exchange-Import": "gs://gcs_artifacts/validation_files/Currency_Exchange_validations.csv",
+  "Financials_Credits_Credit-Memo-Import": "gs://gcs_artifacts/validation_files/CreditMemo_validations.csv",
+  "Financials_Inventory_Inventory-Adjustments-Import": "gs://gcs_artifacts/validation_files/Inventory_Adjustments_validations.csv",
+  "Financials_Classification_Classification-Import": "gs://gcs_artifacts/validation_files/Classification_validations.csv",
+  "Financials_Employees-Employees-Import": "gs://gcs_artifacts/validation_files/employee_validations.csv",
+  "Financials_Inventory_Inventory-Items-Import": "gs://gcs_artifacts/validation_files/Inventory_Item_validations.csv",
+  "Financials_Vendors_Open-Vendor-Credits-Import": "gs://gcs_artifacts/validation_files/Open_Vendor_Credits_(Debit_Memos)_validations.csv",
+  "Financials_Journals_Journal-Entries-Import": "gs://gcs_artifacts/validation_files/Journal_Entries_validations.csv"
+}
+
+

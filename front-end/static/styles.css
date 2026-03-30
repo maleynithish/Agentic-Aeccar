@@ -1,0 +1,74 @@
+/* Container */
+#container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Labels, Inputs, Selects, Buttons */
+label,
+select,
+input[type="file"],
+button {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  display: block;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+
+/* File input & select styling */
+input[type="file"],
+select {
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: #fafafa;
+}
+
+/* Button styling */
+button {
+  background-color: #007acc;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #005fa3;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Message and validation link boxes */
+#message,
+#validationLink {
+  margin-top: 15px;
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 12px;
+  border-radius: 6px;
+  word-wrap: break-word;
+  min-height: 40px;
+}
+
+/* Override inline margins for second heading */
+h1 + h1 {
+  margin-top: 40px;
+}
